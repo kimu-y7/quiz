@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>フロントエンドクイズ</title>
+    <link rel="stylesheet" href="quiz.css">
+</head>
+<body>
+    <header>
+        <div class="logo"><img src="logo.png" alt="ロゴ"></div>
+    </header>
+    <main>
+        <article>
+            <section id="quiz" class="container">
+                <h1>フロントエンドクイズ</h1>
+                <p id="number"><!--1 / 5--></p>
+                <h2 id="question"><!--ここに問題文が表示されます--></h2>
+                <div id="choices">
+                    <!--<label class="choice"><input type="radio" name="choice">選択肢１</label>
+                    <label class="choice"><input type="radio" name="choice">選択肢２</label>
+                    <label class="choice"><input type="radio" name="choice">選択肢３</label> -->
+                </div>
+                <p id="result"><!--◎正解！if文？--></p>
+                <button type="button" id="check">回答する</button>
+                <button type="button" id="next">次へ</button>
+            </section>
+        </article>
+    </main>
+    <script src="quiz.js"></script>
+</body>
+</html>
